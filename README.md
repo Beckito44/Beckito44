@@ -1,4 +1,5 @@
-<img src="assets/header.png" width="100%" alt="Beckett. JMU student building real software with AI. Screenshots of a clip review dashboard, a slot game and a WHOOP dashboard.">
+<img src="assets/header.png" width="100%" alt="Beckett. 
+  student building real software with AI. Screenshots of a clip review dashboard, a slot game and a WHOOP dashboard.">
 
 Hi, I'm Beckett. I'm a student at James Madison University, and I like turning ambitious ideas into software that runs.
 
