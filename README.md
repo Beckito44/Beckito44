@@ -32,7 +32,7 @@ I build with Claude Code. I choose the problem, write the spec, test the result 
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| ReelFree | A phone app that opens Instagram, YouTube and others with Reels, Shorts and ads stripped out | Works in Expo Go |
+| [ReelFree](https://github.com/Beckito44/reelfree) | A phone app that opens Instagram, YouTube and others with Reels, Shorts and ads stripped out | Works in Expo Go, source is public |
 | Agency Admin | Next.js dashboard for running the clipping service: leads, clients, payments, production | Built, no clients yet |
 | Team fitness app | Friends compare recovery and sleep, whatever wearable they own | Early. Data parsing is tested, no app screens yet |
 
