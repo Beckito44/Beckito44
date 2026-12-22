@@ -1,7 +1,6 @@
-<img src="assets/header.png" width="100%" alt="Beckett. 
-  student building real software with AI. Screenshots of a clip review dashboard, a slot game and a WHOOP dashboard.">
+<img src="assets/header.png" width="100%" alt="Beckett. Student building real software with AI. Screenshots of a clip review dashboard, a slot game and a WHOOP dashboard.">
 
-Hi, I'm Beckett. I'm a student at James Madison University, and I like turning ambitious ideas into software that runs.
+Hi, I'm Beckett. I'm a student who likes turning ambitious ideas into software that runs.
 
 I build with Claude Code. I choose the problem, write the spec, test the result and decide what ships. AI writes most of the code, and I'm learning the engineering underneath it as I go.
 
