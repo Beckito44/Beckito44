@@ -1,4 +1,4 @@
-<img src="assets/header.png" width="100%" alt="Beckett. Student building real software with AI. Screenshots of a clip review dashboard, a slot game and a WHOOP dashboard.">
+<img src="assets/intro.png" width="100%" alt="Beckett. Student building real software with AI. Screenshots of a clip review dashboard, a slot game and a WHOOP dashboard.">
 
 Hi, I'm Beckett. I'm a student who likes turning ambitious ideas into software that runs.
 
